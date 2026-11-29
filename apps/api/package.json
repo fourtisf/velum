@@ -15,13 +15,13 @@
   },
   "dependencies": {
     "@fastify/cors": "11.4.3",
-    "@fastify/rate-limit": "11.2.2",
+    "@fastify/rate-limit": "11.3.0",
     "@velum/config": "workspace:*",
     "@velum/db": "workspace:*",
     "@velum/math": "workspace:*",
     "fastify": "5.12.8",
     "ioredis": "5.11.1",
-    "viem": "2.57.19"
+    "viem": "2.58.4"
   },
   "devDependencies": {
     "tsup": "8.5.1",
